@@ -20,6 +20,6 @@ This plugin sets up a few convenience commands:
 
 `gradle recordMode screenshotTests` will run all the screenshot tests and record all the screenshots in your `screenshots/`. You can commit this directory into your repository.  
 
-`gradle verifyMode screenshotTests` runs all the screenshot tests and compares it against the previously recorded screenshots. If any of them fails, this command will fail.
+`gradle verifyMode screenshotTests` runs all the screenshot tests and compares it against the previously recorded screenshots. If any of them fails, this command will fail. We expect you to run this command in continuous integration.
 
 The plugin also sets up compile dependencies for your tests, so you can now just start calling the `Screenshot` API.See [[Creating a screenshot]].
