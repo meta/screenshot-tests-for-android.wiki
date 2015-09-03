@@ -1,0 +1,24 @@
+Setting up screenshot-tests-for-android in a gradle build is very straightforward. Assuming you're using the official android plugin, you just need to apply our plugin:
+
+<code>
+  buildscript {
+    // ...
+    dependencies {
+      // ...
+      classpath 'com.facebook.testing.screenshot:plugin:0.2'
+    }
+  }
+
+  apply plugin: 'screenshot-tests-plugin'
+</code>
+
+By default this overrides your instrumentation test runner, and depending on your set up this can cause problems. See [[Custom InstrumentationTestRunners]] for how to avoid this.
+
+This plugin sets up a few convenience commands:
+
+`gradle screenshotTests` will run all the instrumentation tests, and then generate a report of all of the screenshots.
+
+`gradle recordMode screenshotTests` will run all the screenshot tests and record all the screenshots in your `screenshots/`. You can commit this directory into your repository.  
+
+`gradle verifyMode screenshotTests` runs all the screenshot tests and compares it against the previously recorded screenshots. If any of them fails, this command will fail.
+
