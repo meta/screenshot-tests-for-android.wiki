@@ -2,8 +2,8 @@ Screenshot tests need a specialized InstrumentationTestRunner. By default this i
 
 However very often your organization might already have a custom test runner. In this case you need to override your test runner and call into the Screenshot library's set up and teardown hooks.
 
-<code lang="java">
-public class MyTestRunner extends MyCompanyTestRunner {
+```java
+    public class MyTestRunner extends MyCompanyTestRunner {
   @Override
   public void onCreate(Bundle args) {
     ScreenshotRunner.onCreate(this, args);
@@ -16,4 +16,4 @@ public class MyTestRunner extends MyCompanyTestRunner {
     super.finish(resultCode, results);
   }
 }
-<code>
+```
