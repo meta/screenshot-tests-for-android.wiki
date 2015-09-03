@@ -1,6 +1,6 @@
 Setting up screenshot-tests-for-android in a gradle build is very straightforward. Assuming you're using the official android plugin, you just need to apply our plugin:
 
-<code>
+```groovy
   buildscript {
     // ...
     dependencies {
@@ -10,7 +10,7 @@ Setting up screenshot-tests-for-android in a gradle build is very straightforwar
   }
 
   apply plugin: 'screenshot-tests-plugin'
-</code>
+```
 
 By default this overrides your instrumentation test runner, and depending on your set up this can cause problems. See [[Custom InstrumentationTestRunners]] for how to avoid this.
 
