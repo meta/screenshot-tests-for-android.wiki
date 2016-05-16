@@ -1,6 +1,5 @@
 
-== Excluding non-screenshot tests from the run == 
-
+## Excluding non-screenshot tests from the run
 Running `gradle recordMode screenshotTests` will run the task that was set in the gradle plugin extension field "screenshots", e.g. `connectedAndroidTestTarget=connectedProdDebugAndroidTest`. This will run all instrumentation tests instead of just the screenshot tests. One way to run only the screenshot tests is to set the DefaultProductFlavor field `setTestInstrumentationRunnerArguments` in your build.gradle file. This field allows us to set arguments for the `am instrument` command. In this example, we have our app package called `com.example.app` where our screenshot tests are in the package `com.example.app.tests.screenshots`. 
 
     android {
